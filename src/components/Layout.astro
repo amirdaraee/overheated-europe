@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Analytics from './Analytics.astro';
 interface Props { title: string; description?: string }
 const {
   title,
@@ -51,5 +52,6 @@ const jsonLd = {
   </head>
   <body>
     <slot />
+    <Analytics />
   </body>
 </html>
